@@ -1,0 +1,12 @@
+[package]
+name = "eco-facility-energy-optimizer"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "eco_facility_energy_optimizer"
+path = "src/lib.rs"
+
+[[bin]]
+name = "eco-facility-energy-optimizer"
+path = "src/main.rs"
