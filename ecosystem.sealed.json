@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-facility-energy-optimizer",
+  "iv": "7Wmt4RcpU7uG6GdW",
+  "authTag": "SoFnOayhYoIBcXy7D82rNA",
+  "ciphertext": "PZB05yMa6-Nepo0pwVMeHmXdMW7AsKKKXYmKSu4P7Z9bbSKSH9FAfl1FXNGM_7zERgOCxS4b0dmBWOtlITZyh6SvOCk0HkCN9hxkYEDQQPfHYNC_NE7CCX6WVJRx1ZfpOo-J9oJJ8hHT8-kS_xWT0g3PJrHVtUbRvjzLPtk_AmGsHPRCVIT6M1iqYqMzq0y0_XcS92Mddl2uq3PGup3UfutuI5kgcX-LvayY6YuiX6179DaU5Y4J_7brIwj78d7t06nKGqwZ011nm_OoNERKfX2qqXMgp47L1dJluOiixPDPB62qXLsuBFRPwLNrFgcnrg54r6goXd8kpD2jkvZ3pQcGg1opVRr_INuNmp_gno6tDUp7CcrU44iEClzEOHn8_-GPjRGc_A0P-E4yl1cro36ODLO5ZbMH4SItFsTzVcgO--dMsyuqV1hsgkrPXMwEWlRjIUeGJrkRLLoso-7hSGyVoN4EoQY3Zvl1uSsyB3Ob_qK2tVyyHbYQZPj1sqR1GBoCV9AvfESmwrahL9IWegIAVw-TMiD-oXoeEMMza8xzZZOZ55wtYkbBYqX7djbDy4Pyi1YL4Vuhhn_5aSsgTbCJG6jaDbGdkmmvvHlWwpQgOg-Ai2GcmPp3UuGw5KInvV82WOShymaVOdsAksSworV0Dp5aWrhTnc4PyjWFon3ZqfEh0pb6D8UeEmjgmoCQcj2f-cwGbTCfxptfIwzWuQHSZjnd9pYrEysP5n8FgulOi1OT7w1bhG5eo1IAd-G4qUiYCU02rS1HzuY65A",
+  "encryptedAt": "2026-12-11T07:13:48.884Z"
+}
