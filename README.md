@@ -60,13 +60,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## ⚡️ 🔌 🧩 💡 🧰 🧄 🐙 Facility Energy Optimizer
+## ⚡️ Facility Energy Optimizer
 
-**About:** Rust priority-density heuristic for facility load planning
+**About 🔌:** Rust priority-density heuristic for facility 🧩 load planning | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-facility-energy-optimizer/](https://simoouahbighalinoa.github.io/eco-facility-energy-optimizer/)
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-facility-energy-optimizer/](https://simoouahbighalinoa.github.io/eco-facility-energy-optimizer/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧄
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐙 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
